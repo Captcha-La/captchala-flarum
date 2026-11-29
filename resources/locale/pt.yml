@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "Encontre no seu painel da CaptchaLa em <a>dash.captcha.la</a>. Obrigatório."
+      app_secret_label: "App Secret"
+      app_secret_help: "Somente no servidor. Nunca exponha ao navegador."
+      product_label: "Modo do widget"
+      product_help: "bind, popup, float ou embed. bind se vincula ao botão de envio."
+      product_options:
+        bind: "Vincular ao botão de envio"
+        popup: "Pop-up modal"
+        float: "Widget flutuante"
+        embed: "Incorporado no formulário"
+      lang_label: "Idioma"
+      lang_help: "Tag BCP-47 (ex.: ja, pt-BR) ou 'auto' para seguir o idioma do navegador do visitante."
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "Proteger novas discussões e respostas"
+
+    test:
+      title: "Testar conexão"
+      help_text: "Verifica se o App Key / App Secret salvos conseguem se conectar ao serviço da CaptchaLa. Salve as alterações antes de executar o teste."
+      button: "Testar conexão"
+      success: "Conexão OK."
+      failure: "Falha na conexão: {reason}"
+
+  lib:
+    not_completed: "Conclua o CAPTCHA antes de continuar."
+    error: "Ocorreu um erro ao verificar o CAPTCHA. Tente novamente."
+    rejected: "A verificação CAPTCHA falhou. Tente novamente."
+    unknown_error: "Ocorreu um erro desconhecido. Tente novamente."
+
+  forum:
+    powered_by: "Protegido pela CaptchaLa"
+
+validation:
+  captchala: "A verificação CAPTCHA não foi aprovada."

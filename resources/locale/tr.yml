@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "CaptchaLa panelinizde <a>dash.captcha.la</a> adresinde bulabilirsiniz. Zorunlu."
+      app_secret_label: "App Secret"
+      app_secret_help: "Yalnızca sunucu tarafında kullanılır. Asla tarayıcıya açmayın."
+      product_label: "Widget modu"
+      product_help: "bind, popup, float veya embed. bind, gönder düğmesine bağlanır."
+      product_options:
+        bind: "Gönder düğmesine bağla"
+        popup: "Açılır pencere"
+        float: "Kayan widget"
+        embed: "Forma gömülü"
+      lang_label: "Dil"
+      lang_help: "BCP-47 etiketi (ör. ja, pt-BR) veya ziyaretçinin tarayıcı dilini kullanmak için 'auto'."
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "Yeni tartışmaları ve yanıtları koru"
+
+    test:
+      title: "Bağlantıyı test et"
+      help_text: "Kayıtlı App Key / App Secret ile CaptchaLa hizmetine bağlanılıp bağlanılamadığını kontrol eder. Testi çalıştırmadan önce değişikliklerinizi kaydedin."
+      button: "Bağlantıyı test et"
+      success: "Bağlantı başarılı."
+      failure: "Bağlantı başarısız: {reason}"
+
+  lib:
+    not_completed: "Devam etmeden önce lütfen CAPTCHA'yı tamamlayın."
+    error: "CAPTCHA doğrulanırken bir hata oluştu. Lütfen tekrar deneyin."
+    rejected: "CAPTCHA kontrolü başarısız oldu. Lütfen tekrar deneyin."
+    unknown_error: "Bilinmeyen bir hata oluştu. Lütfen tekrar deneyin."
+
+  forum:
+    powered_by: "CaptchaLa tarafından korunmaktadır"
+
+validation:
+  captchala: "CAPTCHA doğrulaması geçilemedi."

@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "Dapatkan di papan pemuka CaptchaLa anda di <a>dash.captcha.la</a>. Wajib."
+      app_secret_label: "App Secret"
+      app_secret_help: "Untuk pelayan sahaja. Jangan sekali-kali didedahkan kepada pelayar."
+      product_label: "Mod widget"
+      product_help: "bind, popup, float atau embed. bind dipautkan pada butang hantar."
+      product_options:
+        bind: "Pautkan pada butang hantar"
+        popup: "Popup modal"
+        float: "Widget terapung"
+        embed: "Terbenam dalam borang"
+      lang_label: "Bahasa"
+      lang_help: "Tag BCP-47 (cth. ja, pt-BR) atau 'auto' untuk mengikut bahasa pelayar pelawat."
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "Lindungi perbincangan dan balasan baharu"
+
+    test:
+      title: "Uji sambungan"
+      help_text: "Menyemak sama ada App Key / App Secret yang disimpan boleh menyambung ke perkhidmatan CaptchaLa. Simpan perubahan sebelum menjalankan ujian."
+      button: "Uji sambungan"
+      success: "Sambungan berjaya."
+      failure: "Sambungan gagal: {reason}"
+
+  lib:
+    not_completed: "Sila lengkapkan CAPTCHA sebelum meneruskan."
+    error: "Ralat berlaku semasa mengesahkan CAPTCHA. Sila cuba lagi."
+    rejected: "Semakan CAPTCHA gagal. Sila cuba lagi."
+    unknown_error: "Ralat yang tidak diketahui berlaku. Sila cuba lagi."
+
+  forum:
+    powered_by: "Dilindungi oleh CaptchaLa"
+
+validation:
+  captchala: "Pengesahan CAPTCHA tidak lulus."

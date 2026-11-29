@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "Temukan di dasbor CaptchaLa Anda di <a>dash.captcha.la</a>. Wajib."
+      app_secret_label: "App Secret"
+      app_secret_help: "Hanya di sisi server. Jangan pernah dikirim ke browser."
+      product_label: "Mode widget"
+      product_help: "bind, popup, float, atau embed. bind terpasang pada tombol kirim."
+      product_options:
+        bind: "Ikat ke tombol kirim"
+        popup: "Popup modal"
+        float: "Widget mengambang"
+        embed: "Tersemat di formulir"
+      lang_label: "Bahasa"
+      lang_help: "Tag BCP-47 (mis. ja, pt-BR) atau 'auto' untuk mengikuti bahasa browser pengunjung."
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "Lindungi diskusi dan balasan baru"
+
+    test:
+      title: "Uji koneksi"
+      help_text: "Memeriksa apakah App Key / App Secret yang disimpan dapat terhubung ke layanan CaptchaLa. Simpan perubahan sebelum menjalankan uji."
+      button: "Uji koneksi"
+      success: "Koneksi berhasil."
+      failure: "Koneksi gagal: {reason}"
+
+  lib:
+    not_completed: "Selesaikan CAPTCHA sebelum melanjutkan."
+    error: "Terjadi kesalahan saat memverifikasi CAPTCHA. Silakan coba lagi."
+    rejected: "Pemeriksaan CAPTCHA gagal. Silakan coba lagi."
+    unknown_error: "Terjadi kesalahan yang tidak diketahui. Silakan coba lagi."
+
+  forum:
+    powered_by: "Dilindungi oleh CaptchaLa"
+
+validation:
+  captchala: "Verifikasi CAPTCHA tidak lolos."

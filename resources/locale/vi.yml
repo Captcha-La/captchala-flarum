@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "Xem trong bảng điều khiển CaptchaLa tại <a>dash.captcha.la</a>. Bắt buộc."
+      app_secret_label: "App Secret"
+      app_secret_help: "Chỉ dùng ở phía máy chủ. Không bao giờ để lộ ra trình duyệt."
+      product_label: "Chế độ widget"
+      product_help: "bind, popup, float hoặc embed. bind gắn vào nút gửi."
+      product_options:
+        bind: "Gắn vào nút gửi"
+        popup: "Cửa sổ bật lên"
+        float: "Widget nổi"
+        embed: "Nhúng trong biểu mẫu"
+      lang_label: "Ngôn ngữ"
+      lang_help: "Thẻ BCP-47 (vd: ja, pt-BR) hoặc 'auto' để theo ngôn ngữ trình duyệt của khách truy cập."
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "Bảo vệ thảo luận và trả lời mới"
+
+    test:
+      title: "Kiểm tra kết nối"
+      help_text: "Kiểm tra xem App Key / App Secret đã lưu có kết nối được tới dịch vụ CaptchaLa không. Hãy lưu thay đổi trước khi chạy kiểm tra."
+      button: "Kiểm tra kết nối"
+      success: "Kết nối thành công."
+      failure: "Kết nối thất bại: {reason}"
+
+  lib:
+    not_completed: "Vui lòng hoàn tất CAPTCHA trước khi tiếp tục."
+    error: "Đã xảy ra lỗi khi xác minh CAPTCHA. Vui lòng thử lại."
+    rejected: "Kiểm tra CAPTCHA không thành công. Vui lòng thử lại."
+    unknown_error: "Đã xảy ra lỗi không xác định. Vui lòng thử lại."
+
+  forum:
+    powered_by: "Được bảo vệ bởi CaptchaLa"
+
+validation:
+  captchala: "Xác minh CAPTCHA không thành công."

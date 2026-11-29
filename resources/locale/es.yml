@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "Lo encontrarás en tu panel de CaptchaLa en <a>dash.captcha.la</a>. Obligatorio."
+      app_secret_label: "App Secret"
+      app_secret_help: "Solo en el servidor. Nunca lo expongas al navegador."
+      product_label: "Modo del widget"
+      product_help: "bind, popup, float o embed. bind se asocia al botón de envío."
+      product_options:
+        bind: "Asociar al botón de envío"
+        popup: "Ventana emergente"
+        float: "Widget flotante"
+        embed: "Integrado en el formulario"
+      lang_label: "Idioma"
+      lang_help: "Etiqueta BCP-47 (p. ej. ja, pt-BR) o 'auto' para usar el idioma del navegador del visitante."
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "Proteger nuevas discusiones y respuestas"
+
+    test:
+      title: "Probar conexión"
+      help_text: "Comprueba que el App Key / App Secret guardados pueden conectar con el servicio de CaptchaLa. Guarda los cambios antes de ejecutar la prueba."
+      button: "Probar conexión"
+      success: "Conexión correcta."
+      failure: "Error de conexión: {reason}"
+
+  lib:
+    not_completed: "Completa el CAPTCHA antes de continuar."
+    error: "Se produjo un error al verificar el CAPTCHA. Inténtalo de nuevo."
+    rejected: "La verificación CAPTCHA ha fallado. Inténtalo de nuevo."
+    unknown_error: "Se produjo un error desconocido. Inténtalo de nuevo."
+
+  forum:
+    powered_by: "Protegido por CaptchaLa"
+
+validation:
+  captchala: "La verificación CAPTCHA no se ha superado."

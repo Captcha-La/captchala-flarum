@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "Disponible dans votre tableau de bord CaptchaLa sur <a>dash.captcha.la</a>. Obligatoire."
+      app_secret_label: "App Secret"
+      app_secret_help: "Côté serveur uniquement. Ne l'exposez jamais au navigateur."
+      product_label: "Mode du widget"
+      product_help: "bind, popup, float ou embed. bind se rattache au bouton d'envoi."
+      product_options:
+        bind: "Lier au bouton d'envoi"
+        popup: "Fenêtre modale"
+        float: "Widget flottant"
+        embed: "Intégré au formulaire"
+      lang_label: "Langue"
+      lang_help: "Balise BCP-47 (par ex. ja, pt-BR) ou 'auto' pour suivre la langue du navigateur du visiteur."
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "Protéger les nouvelles discussions et réponses"
+
+    test:
+      title: "Tester la connexion"
+      help_text: "Vérifie que l'App Key / App Secret enregistrés peuvent joindre le service CaptchaLa. Enregistrez vos modifications avant de lancer le test."
+      button: "Tester la connexion"
+      success: "Connexion OK."
+      failure: "Échec de la connexion : {reason}"
+
+  lib:
+    not_completed: "Veuillez compléter le CAPTCHA avant de continuer."
+    error: "Une erreur s'est produite lors de la vérification du CAPTCHA. Veuillez réessayer."
+    rejected: "La vérification CAPTCHA a échoué. Veuillez réessayer."
+    unknown_error: "Une erreur inconnue s'est produite. Veuillez réessayer."
+
+  forum:
+    powered_by: "Protégé par CaptchaLa"
+
+validation:
+  captchala: "La vérification CAPTCHA n'a pas abouti."

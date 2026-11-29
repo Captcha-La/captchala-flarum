@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "Находится в панели CaptchaLa на <a>dash.captcha.la</a>. Обязательно."
+      app_secret_label: "App Secret"
+      app_secret_help: "Только для сервера. Никогда не передавайте его в браузер."
+      product_label: "Режим виджета"
+      product_help: "bind, popup, float или embed. bind привязывается к кнопке отправки."
+      product_options:
+        bind: "Привязать к кнопке отправки"
+        popup: "Модальное окно"
+        float: "Плавающий виджет"
+        embed: "Встроенный в форму"
+      lang_label: "Язык"
+      lang_help: "Тег BCP-47 (например, ja, pt-BR) или 'auto', чтобы использовать язык браузера посетителя."
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "Защищать новые обсуждения и ответы"
+
+    test:
+      title: "Проверить подключение"
+      help_text: "Проверяет, могут ли сохранённые App Key / App Secret подключиться к сервису CaptchaLa. Сохраните изменения перед запуском проверки."
+      button: "Проверить подключение"
+      success: "Подключение успешно."
+      failure: "Ошибка подключения: {reason}"
+
+  lib:
+    not_completed: "Пройдите CAPTCHA, чтобы продолжить."
+    error: "При проверке CAPTCHA произошла ошибка. Попробуйте ещё раз."
+    rejected: "Проверка CAPTCHA не пройдена. Попробуйте ещё раз."
+    unknown_error: "Произошла неизвестная ошибка. Попробуйте ещё раз."
+
+  forum:
+    powered_by: "Защищено CaptchaLa"
+
+validation:
+  captchala: "Проверка CAPTCHA не пройдена."

@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "CaptchaLa ダッシュボード（<a>dash.captcha.la</a>）で確認できます。必須。"
+      app_secret_label: "App Secret"
+      app_secret_help: "サーバー側でのみ使用します。ブラウザーには絶対に公開しないでください。"
+      product_label: "ウィジェットモード"
+      product_help: "bind、popup、float、embed のいずれか。bind は送信ボタンに紐づけます。"
+      product_options:
+        bind: "送信ボタンに紐づけ"
+        popup: "モーダルポップアップ"
+        float: "フローティングウィジェット"
+        embed: "フォーム内に埋め込み"
+      lang_label: "言語"
+      lang_help: "BCP-47 タグ（例: ja、pt-BR）、または訪問者のブラウザーに合わせる場合は 'auto'。"
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "新しいディスカッションと返信を保護"
+
+    test:
+      title: "接続テスト"
+      help_text: "保存済みの App Key / App Secret で CaptchaLa サービスに接続できるか確認します。テストの前に変更を保存してください。"
+      button: "接続テスト"
+      success: "接続に成功しました。"
+      failure: "接続に失敗しました: {reason}"
+
+  lib:
+    not_completed: "続行する前に CAPTCHA を完了してください。"
+    error: "CAPTCHA の確認中にエラーが発生しました。もう一度お試しください。"
+    rejected: "CAPTCHA の確認に失敗しました。もう一度お試しください。"
+    unknown_error: "不明なエラーが発生しました。もう一度お試しください。"
+
+  forum:
+    powered_by: "CaptchaLa で保護されています"
+
+validation:
+  captchala: "CAPTCHA の確認に合格しませんでした。"

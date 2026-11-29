@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "可在 CaptchaLa 控制台 <a>dash.captcha.la</a> 中找到。必填。"
+      app_secret_label: "App Secret"
+      app_secret_help: "仅在服务端使用，切勿暴露给浏览器。"
+      product_label: "组件模式"
+      product_help: "bind、popup、float 或 embed。bind 绑定到提交按钮。"
+      product_options:
+        bind: "绑定提交按钮"
+        popup: "弹窗"
+        float: "悬浮组件"
+        embed: "嵌入表单"
+      lang_label: "语言"
+      lang_help: "BCP-47 标签（如 ja、pt-BR），或填 'auto' 跟随访客浏览器语言。"
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "保护新主题和回复"
+
+    test:
+      title: "测试连接"
+      help_text: "检查已保存的 App Key / App Secret 能否连接 CaptchaLa 服务。运行测试前请先保存更改。"
+      button: "测试连接"
+      success: "连接正常。"
+      failure: "连接失败：{reason}"
+
+  lib:
+    not_completed: "请先完成人机验证再继续。"
+    error: "验证码校验出错，请重试。"
+    rejected: "人机验证未通过，请重试。"
+    unknown_error: "发生未知错误，请重试。"
+
+  forum:
+    powered_by: "由 CaptchaLa 提供保护"
+
+validation:
+  captchala: "人机验证未通过。"

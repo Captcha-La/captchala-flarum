@@ -1,0 +1,40 @@
+captchala-flarum:
+  admin:
+    settings:
+      app_key_label: "App Key"
+      app_key_help: "可在 CaptchaLa 控制台 <a>dash.captcha.la</a> 中找到。必填。"
+      app_secret_label: "App Secret"
+      app_secret_help: "僅在伺服器端使用，切勿暴露給瀏覽器。"
+      product_label: "元件模式"
+      product_help: "bind、popup、float 或 embed。bind 綁定到送出按鈕。"
+      product_options:
+        bind: "綁定送出按鈕"
+        popup: "彈出視窗"
+        float: "浮動元件"
+        embed: "嵌入表單"
+      lang_label: "語言"
+      lang_help: "BCP-47 標籤（如 ja、pt-BR），或填 'auto' 跟隨訪客瀏覽器語言。"
+
+      signup: => core.forum.sign_up.title
+      signin: => core.forum.log_in.title
+      forgot: => core.forum.forgot_password.title
+      post: "保護新討論和回覆"
+
+    test:
+      title: "測試連線"
+      help_text: "檢查已儲存的 App Key / App Secret 能否連線至 CaptchaLa 服務。執行測試前請先儲存變更。"
+      button: "測試連線"
+      success: "連線正常。"
+      failure: "連線失敗：{reason}"
+
+  lib:
+    not_completed: "請先完成人機驗證再繼續。"
+    error: "驗證碼驗證出錯，請重試。"
+    rejected: "人機驗證未通過，請重試。"
+    unknown_error: "發生未知錯誤，請重試。"
+
+  forum:
+    powered_by: "由 CaptchaLa 提供保護"
+
+validation:
+  captchala: "人機驗證未通過。"
